@@ -20,7 +20,7 @@
 ```text
 ai-foundations-atlas/
 ├── roadmaps/             F / E / L / A 课程地图与先修关系
-├── notes/                按 F / E / L 归类的知识点主笔记和模块索引
+├── notes/                按 F / E / L / A 归类的知识点主笔记和模块索引
 │   ├── 00-foundations/   F01–F11：共享基础（F12 已迁移至 A）
 │   ├── 10-embodied/      E01–E13：具身智能
 │   ├── 20-llm-agent/     L01–L11：LLM / Agent
@@ -28,7 +28,7 @@ ai-foundations-atlas/
 ├── practice/             轻量自测题型与可选代码实验
 ├── exam-papers/          笔试真题整理与复盘
 ├── applications/         面向具体任务的应用与项目案例
-├── progress/             F / E / L 三条路线的学习与验证记录
+├── progress/             F / E / L / A 四条路线的学习与验证记录
 ├── projects/             ChatGPT 项目配置与跨项目协作入口
 ├── templates/            Markdown 内容模板
 ├── assets/               图片及非代码附件
