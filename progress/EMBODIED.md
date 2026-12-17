@@ -1,6 +1,6 @@
 # E · 具身智能学习进度
 
-> 本文件仅记录 E01–E13 专项课程的学习、练习与验证。F01–F12 共享基础在 [FOUNDATIONS.md](FOUNDATIONS.md) 维护；在其他 ChatGPT 项目开展的 F 课程不重复登记。
+> 本文件仅记录 E01–E13 专项课程的学习、练习与验证。F01–F11 共享基础在 [FOUNDATIONS.md](FOUNDATIONS.md) 维护；在其他 ChatGPT 项目开展的 F 课程不重复登记。
 
 - [具身课程地图](../roadmaps/10-embodied.md)
 - [共享基础进度](FOUNDATIONS.md)

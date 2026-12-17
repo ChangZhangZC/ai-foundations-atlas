@@ -1,6 +1,6 @@
 # F · 共同基础三级知识地图
 
-此地图定义 F01–F12 的知识范围与先修关系。P0 为优先学习，P1 为扩展；清单不是学习完成记录。课程验证以 [F 进度](../progress/FOUNDATIONS.md) 为准。
+此地图定义 F01–F11（F12 已迁移至 A） 的知识范围与先修关系。P0 为优先学习，P1 为扩展；清单不是学习完成记录。课程验证以 [F 进度](../progress/FOUNDATIONS.md) 为准。
 
 ## 模块导航
 
@@ -17,15 +17,15 @@
 | F09 | 训练配置与实验方法 | P0 | [模块首页](../notes/00-foundations/09-training-engineering/README.md) |
 | F10 | GPU、显存与数值性能 | P0 | [模块首页](../notes/00-foundations/10-gpu-precision/README.md) |
 | F11 | 开发工具与系统设计基础 | P1 | [模块首页](../notes/00-foundations/11-software-tooling/README.md) |
-| F12 | 算法笔试专项 | P0 | [模块首页](../notes/00-foundations/12-algorithm-interview/README.md) |
+| F12（迁移入口） | 算法与编程 | — | [A 系列课程地图](30-algorithms.md) |
 
 ## 推荐顺序与跨路线复用
 
-**主线**：F01 Python 源码阅读 → F02 Tensor / Autograd / Module → F03 网络、Loss、Optimizer → F08 数据、时序与 Batch → F04 Attention / Transformer 与 F07 视觉、生成 → F09/F10 训练、精度与 GPU 性能。F05 数学按需穿插，F06 经典 ML、F11 工具、F12 笔试随课程或岗位需求穿插。
+**主线**：F01 Python 源码阅读 → F02 Tensor / Autograd / Module → F03 网络、Loss、Optimizer → F08 数据、时序与 Batch → F04 Attention / Transformer 与 F07 视觉、生成 → F09/F10 训练、精度与 GPU 性能。F05 数学按需穿插，F06 经典 ML、F11 工具随课程穿插；传统算法与 ACM 机考由 A 系列承担。
 
 每课围绕 1–3 个关联概念，以讲解、短代码阅读及 2–4 道轻量题检验；不要求每个概念手写完整模型。前期接触过的 PyTorch 知识先复核，再决定是否压缩铺垫。
 
-关联：[具身智能](10-embodied.md) · [LLM / Agent](20-llm-agent.md) · [实践面试](../practice/CHECKLIST.md)
+关联：[具身智能](10-embodied.md) · [LLM / Agent](20-llm-agent.md) · [算法与编程](30-algorithms.md) · [实践面试](../practice/CHECKLIST.md)
 
 ## 三级知识清单
 
@@ -52,18 +52,14 @@
 
 #### F01.03 I/O与工具
 
-- [ ] ACM 标准输入/EOF/多测试例
+- 通用标准输入语法在 F01；ACM 标准输入/EOF/多测试例专项见 [A01/A15](30-algorithms.md)
 - [ ] 文件/CSV/JSON/YAML
 - [ ] argparse/logging/debugger
 - [ ] pip/conda/依赖版本
 
-#### F01.04 算法
+#### F01.04 算法（已迁移）
 
-- [ ] 复杂度分析
-- [ ] 二分/排序/哈希
-- [ ] 栈/队列/堆
-- [ ] DFS/BFS/树/图
-- [ ] 贪心/动态规划
+传统算法、数据结构与复杂度由 [A 系列](30-algorithms.md) 唯一维护，本编号保留为历史入口。
 
 #### F01.05 科学计算
 
@@ -458,33 +454,6 @@
 - [ ] 安全回滚
 - [ ] 失败恢复
 
-### F12 · 算法笔试专项（P0）
+### F12 · 算法笔试专项（已迁移）
 
-[进入模块](../notes/00-foundations/12-algorithm-interview/README.md)
-
-#### F12.01 基础模式
-
-- [ ] 数组/字符串/哈希
-- [ ] 排序/二分
-- [ ] 双指针/滑动窗口
-- [ ] 前缀和/差分
-
-#### F12.02 结构
-
-- [ ] 栈/队列/堆
-- [ ] 链表/树/Trie
-- [ ] 图/并查集
-
-#### F12.03 算法
-
-- [ ] DFS/BFS/回溯
-- [ ] 贪心/DP
-- [ ] 最短路/拓扑排序
-- [ ] 复杂度估计
-
-#### F12.04 机考
-
-- [ ] 多组输入/EOF/首行数量
-- [ ] 切片与越界
-- [ ] 边界数据
-- [ ] Python 标准库方法
+原课程覆盖已并入 [A01–A16 算法与编程](30-algorithms.md)。不再单独开设 F12 课程；历史入口保留，F01–F11 编号与既有进度不变。

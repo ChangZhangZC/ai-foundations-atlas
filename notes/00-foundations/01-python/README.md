@@ -1,6 +1,6 @@
 # F01 · Python 编程基础
 
-**课程定位**：Python 语法、容器、模块、I/O 与 NumPy。侧重阅读 AI 工程源码、理解配置对象，以及处理算法笔试标准输入。
+**课程定位**：Python 语法、容器、模块、I/O 与 NumPy。侧重阅读 AI 工程源码、理解配置对象，以及通用 I/O；ACM 输入输出及独立算法实现见 [A01/A15](../../../roadmaps/30-algorithms.md)。共享语法主笔记不重复建立。
 
 [查看 F 共享基础课程地图](../../../roadmaps/00-shared.md) · [学习进度](../../../progress/FOUNDATIONS.md) · [自测题型](../../../practice/CHECKLIST.md)
 

@@ -1,6 +1,6 @@
 # L · LLM / Agent 学习进度
 
-> 本文件仅记录 L01–L11 专项课程的学习、练习与验证。F01–F12 共享基础在 [FOUNDATIONS.md](FOUNDATIONS.md) 维护；不复制两套 PyTorch、Transformer 等课程记录。
+> 本文件仅记录 L01–L11 专项课程的学习、练习与验证。F01–F11 共享基础在 [FOUNDATIONS.md](FOUNDATIONS.md) 维护；不复制多套 PyTorch、Transformer 等课程记录。
 
 - [LLM / Agent 课程地图](../roadmaps/20-llm-agent.md)
 - [共享基础进度](FOUNDATIONS.md)

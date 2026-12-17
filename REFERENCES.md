@@ -2,6 +2,13 @@
 
 这里收录用于**课堂引用、代码阅读和参数核对**的参考资料；不是课程进度或历史建设记录。具体 API、配置与默认值应以授课时所读的源码 tag/commit 为准。
 
+## Python、算法与编程
+
+- [Python 官方教程](https://docs.python.org/3/tutorial/) · [Python 标准库](https://docs.python.org/3/library/)：语法、容器、heapq、deque、bisect 等；授课时核对版本。
+- [LeetCode](https://leetcode.cn/)：按 A 知识点选代表题，侧重算法思想与变式。
+- [牛客](https://www.nowcoder.com/)：ACM 输入输出和企业笔试练习；实际题目链接授课时核实。
+- [MIT 6.006 Introduction to Algorithms](https://ocw.mit.edu/)：算法设计、正确性与复杂度的长期参考（具体课程版本按需核实）。
+
 ## 深度学习与 PyTorch
 
 - [PyTorch Tutorials](https://docs.pytorch.org/tutorials/)：Tensor、Autograd、Module、训练、性能调优。

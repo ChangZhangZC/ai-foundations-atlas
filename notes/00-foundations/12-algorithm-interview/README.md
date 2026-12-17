@@ -1,9 +1,3 @@
-# F12 · 算法笔试专项
+# F12 · 算法笔试专项（迁移入口）
 
-**课程定位**：Python 算法笔试涉及的数据结构、常见算法、复杂度和 ACM 输入处理。与日常概念自测区分，可按招聘需要专项训练。
-
-[查看 F 共享基础课程地图](../../../roadmaps/00-shared.md) · [学习进度](../../../progress/FOUNDATIONS.md) · [自测题型](../../../practice/CHECKLIST.md)
-
-## 知识点笔记
-
-本模块知识点在通过相应课程验证后分别建立独立主笔记；待学清单只在课程地图维护。本模块目前尚无独立主笔记。
+本模块原路线整体迁入 [A · Algorithms & Coding](../../../roadmaps/30-algorithms.md)。此处仅保留旧链接兼容；传统算法的主笔记、验证和实践分别维护在 [A 课程地图](../../../roadmaps/30-algorithms.md)、[A 进度](../../../progress/ALGORITHMS.md) 和 [算法实践](../../../practice/algorithms/README.md)。共享 Python 语法仍见 [F01](../01-python/README.md)。迁移前 F12 无独立主笔记，无已验证课程需要搬迁。
